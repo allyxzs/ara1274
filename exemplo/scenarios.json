@@ -1,0 +1,7 @@
+{
+  "scenarios": [
+    {"name": "Steady pipeline", "openings": 12, "applicants_per_opening": 18, "conversion_pct": 4.0, "cost_per_hire": 3200, "recruiter_hours": 240, "days": 60},
+    {"name": "Referral push", "openings": 12, "applicants_per_opening": 10, "conversion_pct": 9.0, "cost_per_hire": 1800, "recruiter_hours": 180, "days": 45},
+    {"name": "Agency sprint", "openings": 12, "applicants_per_opening": 30, "conversion_pct": 3.0, "cost_per_hire": 6500, "recruiter_hours": 90, "days": 30}
+  ]
+}
