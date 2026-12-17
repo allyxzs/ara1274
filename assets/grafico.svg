@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Recruitment scenario costs">
+<rect width="880" height="460" fill="#171204"/>
+<text x="40" y="48" font-family="monospace" font-size="24" font-weight="700" fill="#fef9c3">ARA 1274 — Scenario total cost</text>
+<text x="40" y="76" font-family="monospace" font-size="14" fill="#d6c48a">Illustrative simulation with your own assumptions · 2026-12-17</text>
+<text x="40" y="120" font-family="monospace" font-size="16" fill="#fef3c7">Steady pipeline</text>
+<rect x="40" y="132" width="332.2" height="34" rx="10" fill="#eab308"/>
+<text x="384.2" y="155" font-family="monospace" font-size="15" fill="#fef9c3">45648</text>
+<text x="40" y="188" font-family="monospace" font-size="13" fill="#d6c48a">expected hires 8.6/12 · fill 72% · per hire 5283.33 · est. 83.3 days</text>
+<text x="40" y="220" font-family="monospace" font-size="16" fill="#fef3c7">Referral push</text>
+<rect x="40" y="232" width="239.7" height="34" rx="10" fill="#f59e0b"/>
+<text x="291.7" y="255" font-family="monospace" font-size="15" fill="#fef9c3">32940</text>
+<text x="40" y="288" font-family="monospace" font-size="13" fill="#d6c48a">expected hires 10.8/12 · fill 90% · per hire 3050.0 · est. 50.0 days</text>
+<text x="40" y="320" font-family="monospace" font-size="16" fill="#fef3c7">Agency sprint</text>
+<rect x="40" y="332" width="560.0" height="34" rx="10" fill="#facc15"/>
+<text x="612.0" y="355" font-family="monospace" font-size="15" fill="#fef9c3">76950</text>
+<text x="40" y="388" font-family="monospace" font-size="13" fill="#d6c48a">expected hires 10.8/12 · fill 90% · per hire 7125.0 · est. 33.3 days</text>
+</svg>
